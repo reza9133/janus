@@ -1,0 +1,339 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "cancel_contest": {
+      "params": [
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "commit_entry": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "commitment_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "deposit_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "finalize_contest": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_available_credit": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_contest": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_contest_bundle": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_contest_count": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_entrants": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_entry": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "entrant_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_match": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "left",
+          "int"
+        ],
+        [
+          "right",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_standing": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_table": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "judge_match": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "left",
+          "int"
+        ],
+        [
+          "right",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "list_contests": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "open_contest": {
+      "params": [
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "title_text",
+          "string"
+        ],
+        [
+          "brief_text",
+          "string"
+        ],
+        [
+          "rubric_text",
+          "string"
+        ],
+        [
+          "baseline_text",
+          "string"
+        ],
+        [
+          "prize_wei",
+          "int"
+        ],
+        [
+          "bond_wei",
+          "int"
+        ],
+        [
+          "max_entries",
+          "int"
+        ],
+        [
+          "commit_by",
+          "int"
+        ],
+        [
+          "reveal_by",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "reveal_entry": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ],
+        [
+          "text",
+          "string"
+        ],
+        [
+          "salt_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_entry": {
+      "params": [
+        [
+          "funder_text",
+          "string"
+        ],
+        [
+          "contest_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}
